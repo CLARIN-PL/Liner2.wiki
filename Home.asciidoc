@@ -1,13 +1,14 @@
 Liner2 framework consists of the following modules:
-1. g419-corpus
-2. g419-crete-cli
-3. g419-crete-core
-4. g419-external-dependencies
-5. g419-lib-cli
-6. g419-liner2-cli
-7. g419-liner2-core
-8. g419-liner2-daemon
-9. g419-spatial-cli
-10. g419-spatial-core
-11. g419-toolbox
-12. g419-tools-cli
+. g419-corpus
+. g419-crete-cli
+. g419-crete-core
+. g419-external-dependencies
+. g419-lib-cli
+. g419-liner2-cli
+. g419-liner2-core
+. g419-liner2-daemon
+. g419-spatial-cli
+. g419-spatial-core
+. g419-toolbox
+. g419-tools-cli
+
