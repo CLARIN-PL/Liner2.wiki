@@ -1,0 +1,29 @@
+----
+Use one of the following tools:
+ - categorize                      -- Generuje macierz wystąpień cech dla określonych klas
+                                      anotacji.
+ - classify-arff                   -- Generuje wektor cech dla wskazanych anotacji
+ - convertGeneticRules             -- 
+ - convertJRipRules                -- 
+ - corpus-search                   -- wyszukuje zdania zawierające określone frazy
+ - createDict                      -- ToDo
+ - feature-extractor               -- Generuje wektor cech dla wskazanych anotacji
+ - feature-filter                  -- przetwarza plik z cechami tokenów i filtruje cechy zgodnie
+                                      z określonymi warunkami
+ - feature-matrix                  -- Generuje macierz wystąpień cech dla określonych klas
+                                      anotacji.
+ - google-search                   -- wyszukuje w Google dokumenty z określoną frazą
+ - lemmatizer-data                 -- generuje dane do lematyzacjia dla anotacji
+ - maltparser-wrapped-annotations  -- Parse document(s) with wrapped annotation of specified
+                                      types
+ - morfeusz-inflection             -- tworzy słownik alternacji końcówek dla formy odmienionej i
+                                      formy bazowej
+ - morfeusz-inflection-probability -- tworzy słownik alternacji końcówek dla formy odmienionej i
+                                      formy bazowej
+ - name-categories                 -- tworzy listę kategorii dla nazw w oparciu o określone
+                                      konstrukcje językowe
+ - ner-title-search                -- wyszukuje frazy w cudzysłowach
+ - wikinews-extractor              -- konwertuje dump Wikinews do postaci zbioru plików txt
+ - wordnet                         -- ToDo
+ - wordnet-vn                      -- ToDo
+----
