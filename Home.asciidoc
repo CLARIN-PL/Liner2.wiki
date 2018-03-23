@@ -11,4 +11,4 @@ Liner2 framework consists of the following modules:
 . g419-spatial-cli
 . g419-spatial-core
 . g419-toolbox
-. g419-tools-cli
+. [g419-tools-cli]
