@@ -2,7 +2,7 @@
 
 ## Description
 
-Coverts a dataset into a format in which data were using in PolEval 2019 Task 2.
+Converts a set of annotated documents into a dataset in a format used in PolEval 2019 Task 2.
 
 ## Usage
 
