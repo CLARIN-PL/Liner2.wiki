@@ -1,8 +1,6 @@
 Liner2 framework consists of the following modules:
 
 . g419-corpus
-. g419-crete-cli
-. g419-crete-core
 . g419-external-dependencies
 . g419-lib-cli
 . g419-liner2-cli
