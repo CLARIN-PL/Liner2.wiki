@@ -1,12 +1,2 @@
-Liner2 framework consists of the following modules:
-
-. g419-corpus
-. g419-external-dependencies
-. g419-lib-cli
-. https://github.com/CLARIN-PL/Liner2/wiki/Liner2-actions[g419-liner2-cli]
-. g419-liner2-core
-. g419-liner2-daemon
-. g419-spatial-cli
-. g419-spatial-core
-. g419-toolbox
-. https://github.com/CLARIN-PL/Liner2/wiki/Tools-actions[g419-tools-cli]
+. https://github.com/CLARIN-PL/Liner2/wiki/Liner2-actions[Liner2 actions]
+. https://github.com/CLARIN-PL/Liner2/wiki/Tools-actions[Tools actions]
