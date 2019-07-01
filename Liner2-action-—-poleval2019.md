@@ -6,7 +6,9 @@ Converts a set of annotated documents into a dataset in a format used in PolEval
 
 ## Usage
 
-### Default
+The source set of annotated documents used to generated the training dataset is available here: https://clarin-pl.eu/dspace/handle/11321/692
+
+### Default usage
 
 ```
 ./liner2-cli poleval2019 -i batch:ccl -f kpwr_dump_r240/index_phrases.list -t kpwr_dump_r240_poleval2019
