@@ -19,6 +19,8 @@ Run the service:
 docker-compose up
 ```
 
+## Usage
+
 Test the service:
 ```bash
 python3 stuff/python/liner2rmq.py -t "Pani Ala Nowak mieszkw w Zielonej Górze"
@@ -127,4 +129,9 @@ Expected output:
   </sentence>
  </chunk>
 </chunkList>
+```
+
+Process given file and write the output to another file:
+```
+python3 stuff/python/liner2rmq.py -i INPUT_PATH -o OUTPUT_PATH
 ```
