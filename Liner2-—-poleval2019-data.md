@@ -1,4 +1,4 @@
-# Liner2 action — poleval2019-data
+# Liner2 — poleval2019-data
 
 ## Description
 
