@@ -1,12 +1,14 @@
 # Liner2: ner-summary
 Branch: https://github.com/CLARIN-PL/Liner2/tree/feature/ner-summary
 
+Command:
 ```
 ./liner2-cli ner-summary \
     -i ccl \
     -f stuff/texts/wikipedia-mickiewicz-top8-polem.xml \
     -A "^nam"
 ```
+Sample document: https://github.com/CLARIN-PL/Liner2/blob/feature/ner-summary/stuff/texts/wikipedia-mickiewicz-top8-polem.xml
 
 Output:
 ```
