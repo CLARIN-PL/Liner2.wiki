@@ -1,4 +1,5 @@
 # Liner2: ner-summary
+Branch: https://github.com/CLARIN-PL/Liner2/tree/feature/ner-summary
 
 ```
 ./liner2-cli ner-summary \
