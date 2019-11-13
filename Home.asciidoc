@@ -1,2 +1,3 @@
 . https://github.com/CLARIN-PL/Liner2/wiki/Liner2-actions[Liner2 actions]
+. [Liner2 output formats]
 . https://github.com/CLARIN-PL/Liner2/wiki/Tools-actions[Tools actions]
